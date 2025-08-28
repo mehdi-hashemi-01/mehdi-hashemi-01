@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Mehdi Mohammad Hashemi
 
-👀 I’m passionate about **Machine Learning**, **Deep Learning**, and **Recommender Systems**.  
+👀 I’m passionate about **Machine Learning**, **Deep Learning**, and **Computer Vision**.  
 🌱 Currently exploring **Multi-Agent Deep Reinforcement Learning**.  
 
 💻 I’m a seasoned **Full-Stack Developer** with **12+ years of experience** building SEO-optimized web applications and **4+ years** developing Android apps with Java.  
