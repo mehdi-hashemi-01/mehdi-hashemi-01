@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Mehdi Hashemi
+# 👋 Hi, I’m Mehdi Mohammad Hashemi
 
 👀 I’m passionate about **Machine Learning**, **Deep Learning**, and **Recommender Systems**.  
 🌱 Currently exploring **Multi-Agent Deep Reinforcement Learning**.  
