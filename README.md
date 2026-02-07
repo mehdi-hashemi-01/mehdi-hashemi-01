@@ -1,13 +1,10 @@
-# 👋 Hi, I’m Mehdi Mohammad Hashemi
+# 👋 Hi, I’m Mehdi Mohamad Hashemi
 
-👀 I’m passionate about **Machine Learning**, **Deep Learning**, and **Computer Vision**.  
-🌱 Currently exploring **Multi-Agent Deep Reinforcement Learning**.  
+🤖 **Senior Applied AI Engineer (Computer Vision / Deep Learning)** | **Senior Backend Engineer (Rust)** | Research-to-Production  
+👀 I work on **ML/DL**, **Computer Vision**, and I’m exploring **LLMs** and **Multi-Agent Systems**.  
+⚙️ I build performant services with **Rust (Axum)** and production systems with **Node.js/Express/Vue** using **PostgreSQL/NoSQL**.
 
-💻 I’m a seasoned **Full-Stack Developer** with **12+ years of experience** building SEO-optimized web applications and **4+ years** developing Android apps with Java.  
+📫 **Contact:** mehdi.hashemi.01010@gmail.com  
+🔗 **LinkedIn:** linkedin.com/in/mehdi-mohamad-hashemi
 
-🎓 In my graduate studies, I focused on **Data Mining, Machine Learning, and Deep Learning**, combining research with practical applications.  
-
-📫 **Get in touch:** mehdi.hashemi.01010@gmail.com  
-
-🌟 I love turning complex problems into elegant, working solutions and sharing knowledge with the community.
 
