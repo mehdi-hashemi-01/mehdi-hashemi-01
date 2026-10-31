@@ -1,5 +1,3 @@
-# Data Analysis | Python & SQL | Teaching & Problem Solving
-
 # Mehdi Mohamad Hashemi
 
 **Data Analysis | Python & SQL | Teaching & Problem Solving**
