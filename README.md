@@ -4,7 +4,7 @@
 
 **Data Analyst | Machine Learning & Deep Learning Research**
 
-Python · SQL · Statistical Analysis · Computer Vision · Trustworthy AI
+Python · SQL · Power BI · Statistical Analysis · Computer Vision · Trustworthy AI
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehdi-mohamad-hashemi/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mehdi-hashemi-01?tab=repositories)
@@ -15,31 +15,31 @@ Python · SQL · Statistical Analysis · Computer Vision · Trustworthy AI
 
 ## About Me
 
-My work spans data analytics, software development, and applied machine learning research. I use Python and SQL to investigate business questions, assess data quality, develop analytical workflows, and communicate findings through visualizations and structured reports.
+I use SQL and Python to study sales, inventory, and customer behavior. Recent projects look at how much capital is tied up in slow-moving stock, how sales compare with targets, and where shoppers leave the purchase funnel.
 
-My research focuses on the reliability of deep learning models when data is limited or differs from the training distribution. I am particularly interested in data-efficient learning, uncertainty estimation, model calibration, and generalization in computer vision.
-
-Across both analytics and research, I prioritize clear methodology, reproducible experiments, meaningful evaluation, and documentation that makes the work easy to understand and extend.
+My research focuses on computer vision with limited labels and changing data distributions. I study how well models generalize to unfamiliar images and whether their confidence reflects their accuracy.
 
 ## Data Analytics Portfolio
 
-My analytics projects are organized around practical business questions, from raw data inspection and preparation to statistical analysis, metric definition, and reporting.
-
 ### Featured Projects
 
-| Project | Analytical Focus | Key Topics |
+| Project | Business Question | Analytical Focus |
 | :--- | :--- | :--- |
-| [**Olist E-Commerce Sales Analysis**](https://github.com/mehdi-hashemi-01/olist-ecommerce-sales-analysis) | Sales performance, customer behavior, and order fulfillment using Brazilian e-commerce data | Revenue & AOV, customer segmentation, RFM, cohort analysis, delivery performance, product and category trends |
-| [**NYC Taxi Trip Analysis**](https://github.com/mehdi-hashemi-01/nyc-taxi-trip-analysis) | Urban mobility and operational analysis using New York City taxi trip records | Temporal demand patterns, trip duration, geospatial analysis, outlier detection, statistical comparisons |
+| [**Supply Chain & Inventory Analytics**](https://github.com/mehdi-hashemi-01/supply-chain-inventory-analytics) | Which products need a replenishment review, and where could lower stock levels free up working capital? | AdventureWorks2022, supplier performance, ABC–XYZ classification, safety stock, reorder points, inventory turnover |
+| [**Enterprise Business Intelligence**](https://github.com/mehdi-hashemi-01/enterprise-business-intelligence) | How do sales compare with quotas, and which departments account for budget variances? | AdventureWorksDW, SQL Server dimensional modeling, channel profitability, sales forecasting, financial reporting |
+| [**Product Analytics & Conversion Funnel**](https://github.com/mehdi-hashemi-01/product-analytics-conversion-funnel) | Where do shoppers drop out, and how often do they return to buy the same product? | Python, DuckDB, session analysis, ordered funnels, cart recovery, price sensitivity |
+| [**Olist E-Commerce Sales Analysis**](https://github.com/mehdi-hashemi-01/olist-ecommerce-sales-analysis) | How much of a change in average order value comes from basket size, item prices, or product mix? | Order-level metrics, matched products, customer segments, cohorts, delivery performance |
+| [**NYC Taxi Trip Analysis**](https://github.com/mehdi-hashemi-01/nyc-taxi-trip-analysis) | How do recorded trip volumes and travel times vary by hour and location? | Pickup patterns, trip duration, geospatial analysis, outlier detection, statistical comparisons |
 
-### Projects in Development
+### Selected Findings
 
-| Project | Intended Scope |
-| :--- | :--- |
-| **Supply Chain & Inventory Analytics** | Inventory performance, procurement, supplier evaluation, stock movement, and ABC analysis using AdventureWorks and SQL Server |
-| **Enterprise Business Intelligence** | Relational and dimensional data modeling, business KPIs, reporting, and Power BI |
-| **Product Analytics & Conversion Funnel** | User behavior, funnel conversion, retention, cohort performance, and experimentation |
-| **Stock Market Performance & Risk Analysis** | Financial time series, returns, volatility, drawdowns, and portfolio risk metrics |
+- **Inventory risk.** Four of 432 products had zero stock in the inventory snapshot. The snapshot flags items for review, but it cannot tell us how often stockouts occurred.
+- **Sales targets.** Of 153 employee-quarter groups with quotas, 149 matched reseller sales activity. Ten groups had multiple quota records, so I flagged them for review before interpreting target attainment.
+- **Purchase conversion.** Across five months of cosmetics store activity, 6.36% of users completed the ordered funnel. At the session level, conversion was 2.36%. The first measure captures shoppers who may return across visits. The second asks whether the journey fits within one visit.
+
+### In Development
+
+**Stock Market Performance & Risk Analysis** explores daily returns, rolling volatility, and drawdowns across S&P 500 companies.
 
 ### Analytics Competencies
 
@@ -104,29 +104,25 @@ I am interested in research collaboration on reliable and data-efficient machine
 | Area | Technologies & Methods |
 | :--- | :--- |
 | **Programming & Data** | Python, SQL, NumPy, pandas |
-| **Databases** | PostgreSQL, Microsoft SQL Server, MySQL |
+| **Databases** | Microsoft SQL Server, DuckDB, PostgreSQL, MySQL |
 | **Machine Learning** | scikit-learn, classification, ensemble methods, feature engineering, model evaluation |
 | **Deep Learning** | PyTorch, torchvision, CNNs, pretrained models, transfer learning |
 | **Statistics & Visualization** | SciPy, Matplotlib, Seaborn, statistical inference, exploratory analysis |
-| **Business Intelligence (Developing)** | Power BI, Power Query, DAX, dimensional modeling |
+| **Business Intelligence** | Power BI, Power Query, DAX, dimensional modeling, KPI design |
 | **Software Development** | PHP, Node.js, Vue.js, Git, GitHub |
 
 ## Teaching & Problem Solving
 
-Alongside my projects, I teach and develop learning materials in Python, data analysis, machine learning, algorithms, and problem solving.
+I teach Python, data analysis, and machine learning. My classroom exercises include prompts in English and Persian.
 
-- Data analysis with Python, pandas, and SQL
-- Machine learning concepts and practical model evaluation
-- Data structures, algorithmic patterns, and time/space complexity
-- Topic-based LeetCode practice and worked solutions
-
-My teaching materials may include Persian explanations; repository overviews and key technical documentation are written in English.
+- [**Algorithms & Problem Solving**](https://github.com/mehdi-hashemi-01/algorithms-problem-solving) groups Python solutions and classroom exercises by pattern, including array traversal, prefix sums, hashing, and frequency counting.
+- [**Python Exercises**](https://github.com/mehdi-hashemi-01/python) covers loops, dictionaries, and functions, with a vocabulary-to-audio mini-project.
 
 ## How I Work
 
-**Analytics:** Business question → data quality → preparation → metrics → analysis → findings and limitations.
+**Analytics** · Business question → data quality → preparation → metrics → analysis → findings and limitations.
 
-**Research:** Research question → baselines → controlled experiments → evaluation → error analysis → reproducible reporting.
+**Research** · Research question → baselines → controlled experiments → evaluation → error analysis → reproducible reporting.
 
 ## Connect
 
